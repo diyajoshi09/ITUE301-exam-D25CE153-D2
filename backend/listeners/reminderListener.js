@@ -6,7 +6,7 @@ appointmentEvents.on('appointment-booked', async (payload) => {
   try {
     const { appointmentNo, doctorName, date, timeSlot } = payload || {};
     console.log(
-      `[${new Date().toISOString()}] [REMINDER] start -> SMS reminder queued for ${appointmentNo} (Dr. ${doctorName}, ${date} at ${timeSlot})`
+      `[${new Date().toISOString()}] [REMINDER] start -> SMS reminder queued for ${appointmentNo} (${doctorName}, ${date} at ${timeSlot})`
     );
 
     await delay(2000);
